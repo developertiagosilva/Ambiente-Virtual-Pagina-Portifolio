@@ -1,0 +1,78 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- No <head> do seu HTML -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    <title>Hiring Alert - Software Developer</title>
+</head>
+<body>
+<main class="card-container">
+    
+    <!-- Topo Superior Esquerdo -->
+    <header class="top-header">
+      <span class="badge-alert">HIRING ALERT</span>
+    </header>
+
+    <!-- Seção do Título Principal (Hero) -->
+    <section class="hero-title">
+      <h1 class="main-title">
+        Software
+        <span class="sub-title">Developer</span>
+      </h1>
+    </section>
+
+    <!-- Grade de Informações Inferiores -->
+    <section class="info-grid">
+      
+      <!-- Coluna Esquerda: Salário e Link -->
+      <div class="col-left">
+        <div class="info-block">
+          <h2>HIRING ALERT</h2>
+          <p class="highlight-text">Compensation: $800–$1,200/month</p>
+        </div>
+
+        <div class="info-block apply-block">
+          <p class="label">Apply Now</p>
+          <a href="https://techihire.com" class="link-url">techihire.com</a>
+        </div>
+      </div>
+
+      <!-- Coluna Direita: Descrição, Requisitos e Local -->
+      <div class="col-right">
+        <p class="description">
+          We’re looking for a skilled<br>
+          Software Developer.
+        </p>
+
+        <div class="requirements">
+          <h3>Requirements</h3>
+          <ul>
+            <li>Python</li>
+            <li>SQL Databases</li>
+            <li>Git & Version Control</li>
+            <li>Problem Solving</li>
+          </ul>
+        </div>
+
+        <div class="location-details">
+          <p><strong>Location:</strong> Remote</p>
+          <p><strong>Employment Type:</strong> Full-Time</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Rodapé Interno com Linha Superior -->
+    <footer class="card-footer">
+      <p>TECHIHIRE • REMOTE CAREERS • FULL-TIME</p>
+    </footer>
+
+  </main>
+</body>
+</html>
